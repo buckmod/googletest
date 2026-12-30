@@ -11,7 +11,7 @@ cleanup() {
 }
 trap cleanup EXIT
 
-copier copy --trust --defaults --vcs-ref v0.7.2 gh:buckmod/buck2-cpp-starter "$work/app"
+copier copy --trust --defaults --vcs-ref v0.7.3 gh:buckmod/buck2-cpp-starter "$work/app"
 mkdir -p "$work/app"/{vendor/googletest,tests}
 cp -R .buckconfig .buckconfig.d BUCK MODULE.bzl tests "$work/app/vendor/googletest/"
 cp tests/consumer.BUCK "$work/app/tests/BUCK"
